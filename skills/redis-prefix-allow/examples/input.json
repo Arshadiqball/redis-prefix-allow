@@ -1,0 +1,10 @@
+{
+  "schema": [
+    "invoice:",
+    "session:",
+    "lock:"
+  ],
+  "used": [
+    "invoice:"
+  ]
+}
